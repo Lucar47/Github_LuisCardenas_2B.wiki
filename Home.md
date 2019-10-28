@@ -2,7 +2,7 @@
 
 ## Main Characters
 
-- Cloud Strife
+- [Cloud Strife](https://github.com/Lucar47/Github_LuisCardenas_2B/wiki/Cloud-Strife)
 
 ![](https://vignette.wikia.nocookie.net/es.finalfantasy/images/c/ca/Cloud_Strife_-_Arte_Nomura.jpg/revision/latest?cb=20090526165815)
 - Tifa Lockhart
